@@ -505,11 +505,12 @@ class ModernTempCard extends HTMLElement {
           display: flex;
           align-items: stretch;
           gap: 10px;
-          flex-wrap: wrap;
+          flex-wrap: nowrap;
         }
 
         .kpi-box {
-          min-width: 118px;
+          flex: 1 1 0;
+          min-width: 0;
           background: var(--mtc-surface);
           border: 1px solid var(--mtc-border);
           border-radius: 12px;
